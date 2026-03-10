@@ -1,0 +1,15 @@
+/* Directives TailwindCSS - Importe les styles de base, composants et utilitaires */
+@import "tailwindcss";
+
+/* Styles globaux personnalisés */
+@layer base {
+  /* Configuration de la police et du rendu du texte */
+  body {
+    @apply font-sans antialiased;
+  }
+
+  /* Reset des marges et paddings pour une meilleure cohérence */
+  * {
+    @apply m-0 p-0 box-border;
+  }
+}

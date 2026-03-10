@@ -1,0 +1,68 @@
+# =========================
+# Système / éditeurs
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.temp
+.vscode/
+.idea/
+
+# =========================
+# Git / divers
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Backend Laravel
+# =========================
+/backend/vendor/
+/backend/node_modules/
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/data/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/storage/app/public/*
+!/backend/storage/app/public/.gitignore
+/backend/bootstrap/cache/*.php
+/backend/public/hot
+/backend/public/storage
+
+# Base de données locale
+/backend/database/*.sqlite
+!/backend/database/.gitignore
+
+# Tests / coverage backend
+/backend/.phpunit.result.cache
+/backend/coverage/
+
+# Swagger généré
+/backend/storage/api-docs/
+
+# =========================
+# Frontend React / Vite
+# =========================
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env
+/frontend/.env.*
+!/frontend/.env.example
+/frontend/coverage/
+/frontend/.vite/
+
+# =========================
+# Fichiers locaux du projet
+# =========================
+*.pid
+*.seed
+*.pid.lock
